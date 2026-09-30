@@ -23,9 +23,9 @@
 
 ## Quick links
 
-| | |
+| I want to... | Go to |
 |---|---|
-| **Report a data issue or bug, suggest a feature, ask a question** | [Discussions](https://github.com/hammerhub-com/hammerhub-community/discussions) |
-| **Help centre** | [help.oldworldrankings.com](https://help.oldworldrankings.com/) |
-| **Chat with the community** | [Discord](https://discord.gg/wCkmAT6m52) |
-| **Lost lists, sign-in or billing** | support@oldworldrankings.com |
+| Report a data issue or bug, suggest a feature, ask a question | [Discussions](https://github.com/hammerhub-com/hammerhub-community/discussions) |
+| Get help | [help.oldworldrankings.com](https://help.oldworldrankings.com/) |
+| Chat with the community | [Discord](https://discord.gg/wCkmAT6m52) |
+| Sort out lost lists, sign-in or billing | support@oldworldrankings.com |
