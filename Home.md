@@ -7,7 +7,7 @@
 <h1 align="center">Old World Rankings Community</h1>
 
 <p align="center">
-  Feedback, questions and ideas for the Old World Rankings Battle Builder.<br>
+  Feedback, questions and ideas for Old World Rankings and its Battle Builder.<br>
   <a href="https://apps.apple.com/app/id6757371153">App Store</a> &nbsp;|&nbsp;
   <a href="https://play.google.com/store/apps/details?id=com.oldworldrankings.android">Google Play</a> &nbsp;|&nbsp;
   <a href="https://www.oldworldrankings.com/">Website</a>
